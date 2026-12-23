@@ -1,0 +1,16 @@
+{
+  "extraKnownMarketplaces": {
+    "ai-skills": {
+      "source": {
+        "source": "github",
+        "repo": "Alhassanamedu/AI-Skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "ponytail@ai-skills": true
+  },
+  "env": {
+    "PONYTAIL_DEFAULT_MODE": "lite"
+  }
+}
