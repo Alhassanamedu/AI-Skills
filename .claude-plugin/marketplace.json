@@ -21,6 +21,15 @@
       "name": "motion-kit",
       "source": "./plugins/motion-kit",
       "description": "Social and marketing motion graphics in code: brand intake, launch videos, animated charts, milestone reveals, loop covers, 3D titles, Vox-style explainers and reel export."
+    },
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DietrichGebert/ponytail.git",
+        "sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+      },
+      "description": "Lazy senior dev mode by Dietrich Gebert: the simplest, shortest solution that works, with lite, full and ultra levels."
     }
   ]
 }
