@@ -1,6 +1,6 @@
 # AI-Skills
 
-My collection of Claude Code skills. Started 25 November 2026; Remotion and motion-kit skills added 26 November 2026.
+My collection of Claude Code skills. Started 25 November 2026; Remotion and motion-kit skills added 26 November 2026; ponytail added 23 December 2026.
 
 ## Install in Claude Code
 
@@ -9,6 +9,7 @@ claude plugin marketplace add Alhassanamedu/AI-Skills
 claude plugin install motion-graphics@ai-skills
 claude plugin install remotion@ai-skills
 claude plugin install motion-kit@ai-skills
+claude plugin install ponytail@ai-skills
 ```
 
 Install only the plugin you need. To use just one skill instead, copy its folder from `plugins/<plugin>/skills/` into `~/.claude/skills/`.
@@ -81,6 +82,15 @@ Remotion's official skills for making videos with React code (`plugins/remotion`
 - *The skills themselves:* the upstream repo has no licence file. Remotion publishes them for anyone to install, but strictly no redistribution licence is granted. Re-copy from upstream if in doubt.
 - *Videos you make with Remotion:* Remotion is free for individuals and small companies; larger companies need a paid company licence. Check the current terms before paid client work: https://www.remotion.dev/docs/license (or ask Claude to use `remotion-license`).
 
+## Ponytail
+
+Dietrich Gebert's "lazy senior dev" mode: Claude writes the smallest change that fully solves the task. Unlike the other plugins, its files are not copied here. The marketplace points to the upstream repo, fixed at a commit I chose, so upstream changes don't arrive until that commit is updated.
+
+- **Use it:** `/ponytail lite`, `full` or `ultra`; `/ponytail off` to stop. It switches itself on at **full** in every session. To start in lite instead, run `/ponytail default lite` once.
+- **It runs scripts:** hooks run at session start and on each message. It also keeps a local record of task cost and tokens in `~/.config/ponytail/band/`. Nothing is sent out unless you set a webhook URL in its settings.
+- **Needs:** Node.js.
+- **Licence:** MIT. **Yes**, you can use it for paid client work.
+
 ## Sources
 
 Copied from the upstream repositories on 25 November 2026. Showcase videos and image examples were left out to keep the repo small. Each skill keeps its original licence file.
@@ -92,5 +102,6 @@ Copied from the upstream repositories on 25 November 2026. Showcase videos and i
 - Lemo-Opuscar: https://github.com/lemomo-ai/lemo-opuscar
 - Motion-kit: https://github.com/charlie947/motion-graphics-skills (copied 25 November 2026 at commit 229022e; MIT, Charlie Hills). Merged as PR #1, moved into a plugin 26 November 2026
 - Remotion: https://github.com/remotion-dev/skills (copied 26 November 2026 at commit a3f4098; skill version 4.0.547)
+- Ponytail: https://github.com/DietrichGebert/ponytail (linked, not copied; version 5.4.0, commit c018488, added 23 December 2026)
 
-To update a skill, re-copy its folder from the upstream repo.
+To update a skill, re-copy its folder from the upstream repo. To update ponytail, review the upstream changes, then change its `sha` in `.claude-plugin/marketplace.json`.
